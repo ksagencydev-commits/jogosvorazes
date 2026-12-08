@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Letrinho",
+    "slug": "letrinho",
+    "scheme": "letrinho",
+    "version": "0.1.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "app.letrinho.mobile",
+      "allowBackup": false
+    },
+    "ios": {
+      "bundleIdentifier": "app.letrinho.mobile"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "require-corp",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Letrinho usa suas fotos para personalizar capas e o perfil.",
+          "cameraPermission": "O Letrinho usa a câmera para fotografar capas e trechos privados.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications"
+    ],
+    "updates": {
+      "enabled": false
+    },
+    "web": {
+      "output": "static"
+    }
+  }
+}
